@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+
+[[mods]]
+modId="gumwormfix"
+version="1.0.0"
+displayName="GumwormFix"
+displayURL=""
+credits="."
+authors="DTEofCourse"
+description="Fixes a compatibility issue between Alex's Caves and Origins mods"
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.gumwormfix]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.gumwormfix]]
+    modId="origins"
+    mandatory=true
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.gumwormfix]]
+    modId="alexscaves"
+    mandatory=true
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"

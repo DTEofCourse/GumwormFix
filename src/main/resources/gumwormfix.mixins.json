@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.dte.gumwormfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "GumwormComponentFixMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
